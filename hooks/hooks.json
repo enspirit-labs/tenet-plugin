@@ -1,0 +1,17 @@
+{
+  "description": "Tenet lifecycle hooks for Claude Code",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/scripts/claude-session-start.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

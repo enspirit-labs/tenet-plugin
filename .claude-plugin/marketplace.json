@@ -1,0 +1,19 @@
+{
+  "name": "tenet-marketplace",
+  "owner": {
+    "name": "Enspirit",
+    "url": "https://tenet.enspirit.us"
+  },
+  "metadata": {
+    "description": "Official Tenet plugin marketplace for Claude.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "tenet",
+      "source": "./",
+      "description": "Living design context for your team and agents. Capture signals, query research and decisions, review UI and copy against your rulebook, and iterate on prototypes in Tenet.",
+      "version": "0.1.0"
+    }
+  ]
+}

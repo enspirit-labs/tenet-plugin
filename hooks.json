@@ -1,0 +1,12 @@
+{
+  "tenet-session-start": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "./scripts/antigravity-session-start.sh",
+        "timeout": 5
+      }
+    ]
+  }
+}

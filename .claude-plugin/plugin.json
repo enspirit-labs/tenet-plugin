@@ -1,0 +1,20 @@
+{
+  "name": "tenet",
+  "version": "0.1.0",
+  "description": "Living design context for your team and agents. Capture signals, query research and decisions, review UI and copy against your rulebook, and iterate on prototypes in Tenet.",
+  "author": {
+    "name": "Enspirit",
+    "url": "https://tenet.enspirit.us"
+  },
+  "homepage": "https://tenet.enspirit.us",
+  "repository": "https://github.com/enspirit-labs/tenet-plugin",
+  "license": "MIT",
+  "keywords": [
+    "tenet",
+    "design-governance",
+    "design-systems",
+    "prototypes",
+    "personas",
+    "mcp"
+  ]
+}
